@@ -1,0 +1,6 @@
+{
+  "name": "omar",
+  "age": 25,
+  "isStudent": false,
+  "skills": ["c#", "JavaScript", "SQL"]
+}
